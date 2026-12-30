@@ -3,7 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>My School app</title>
+<title>Asha Public School</title>
+<link rel="apple-touch-icon" href="logo.png">
+<link rel="icon" href="logo.png">
+<meta name="apple-mobile-web-app-title" content="Asha School">
 <meta name="claude:search" content="A phone-style school app with notices, a weekly class timetable, a homework checklist and upcoming events. You can rename the school and add homework. Dark green header with a chalk-yellow accent; also a student planner.">
 <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;800&display=swap" rel="stylesheet">
 <style>
@@ -51,7 +54,7 @@ dialog{border-radius:24px}
 </head>
 <body>
 <div class="app">
-<header><h1 id="name"></h1><p id="date"></p></header>
+<header><img src="logo.png" alt="School logo" width="72" height="72" style="object-fit:contain;background:#fff;border-radius:50%" onerror="this.remove()"><h1 id="name"></h1><p id="date"></p></header>
 <main id="main"></main>
 </div>
 <nav id="nav"></nav>
